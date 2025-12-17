@@ -1,0 +1,28 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: python-test-1
+  description: python-test-1
+  tags:
+    - python
+    - aws
+    - eks
+    - flask
+  annotations:
+    github.com/project-slug: backstage-beach/python-test-1
+    backstage.io/techdocs-ref: dir:.
+    backstage.io/kubernetes-id: python-test-1
+    backstage.io/kubernetes-namespace: python-test-1
+    argocd/app-name: python-test-1
+  links:
+    - url: https://github.com/backstage-beach/python-test-1
+      title: GitHub Repository
+      icon: github
+    - url: https://argocd.demotw.com/applications/python-test-1
+      title: ArgoCD Application
+      icon: dashboard
+spec:
+  type: service
+  lifecycle: experimental
+  owner: group:default/backstage-team
+  system: backstage-beach-portal

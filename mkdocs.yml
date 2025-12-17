@@ -1,0 +1,18 @@
+site_name: python-test-1
+site_description: python-test-1
+
+nav:
+  - Home: index.md
+  - Deployment: deployment.md
+  - API Reference: api.md
+
+plugins:
+  - techdocs-core
+
+markdown_extensions:
+  - admonition
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true

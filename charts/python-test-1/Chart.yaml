@@ -1,0 +1,6 @@
+apiVersion: v2
+name: python-test-1
+description: Helm chart for python-test-1 - python-test-1
+type: application
+version: 0.1.0
+appVersion: "0.1.0"
